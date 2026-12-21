@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/1505648050.svg)](https://doi.org/10.5281/zenodo.25491054)
 [1] # pdac-risk-model
 
 A reproducible, pre-specified overall-survival risk model for pancreatic ductal adenocarcinoma (PDAC), built end-to-end from public data: clinical covariates plus recurrent genomic alterations, validated by repeated cross-validation on the TCGA PAAD PanCancer Atlas cohort (184 patients, 99 events).
