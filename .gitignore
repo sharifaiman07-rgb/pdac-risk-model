@@ -1,0 +1,14 @@
+# generated data and results (reproduce with scripts/)
+01_data/*
+!01_data/api_provenance_log.csv
+02_results/*
+03_figures/*
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# os
+.DS_Store
